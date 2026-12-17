@@ -3543,9 +3543,9 @@
     "uid": 35,
     "coldkey": "5EqgSKB8tg6s9JSivB6UvuXfPbrk3YRzaPjX3iMJy3WBxye2",
     "hotkey": "5E4wguKQN4wpyn6WvNK9Pf66AJjuEP777tkWGQ2dk4WLfME2",
-    "snapshots": 5,
+    "snapshots": 6,
     "best_rank": 23,
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-12T20:45:05+00:00",
@@ -3621,6 +3621,21 @@
         "rank_change": "3",
         "alpha_change": "-2.278026634",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 35,
+        "coldkey": "5EqgSKB8tg6s9JSivB6UvuXfPbrk3YRzaPjX3iMJy3WBxye2",
+        "hotkey": "5E4wguKQN4wpyn6WvNK9Pf66AJjuEP777tkWGQ2dk4WLfME2",
+        "alpha_stake": 0.695822057,
+        "tao_balance": 0.0,
+        "incentive": 0.0046997787,
+        "emission": 0.695822044,
+        "rank": 28,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -5,
+        "alpha_change": 0.695822057,
+        "tao_change": 0.0
       }
     ]
   },
@@ -3898,19 +3913,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 115,
-        "coldkey": "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
-        "hotkey": "5EFDrihJvcuMuCHhtErxdJ1TZPA3y9pvMT4XS8XCj9VdpG7X",
-        "alpha_stake": 37.900921955,
-        "tao_balance": 0.0,
-        "incentive": 0.0312046998,
-        "emission": 4.606720977,
-        "rank": 6,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -5,
-        "alpha_change": 37.900921955,
-        "tao_change": 0.0
+        "rank": "6",
+        "uid": "115",
+        "coldkey": "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
+        "hotkey": "5EFDrihJvcuMuCHhtErxdJ1TZPA3y9pvMT4XS8XCj9VdpG7X",
+        "alpha_stake": "37.900921955",
+        "tao_balance": "0.0",
+        "incentive": "0.0312046998",
+        "emission": "4.606720977",
+        "rank_change": "-5",
+        "alpha_change": "37.900921955",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -4503,9 +4518,9 @@
     "uid": 88,
     "coldkey": "5EkVEnuj99ieuhckR5DYssiT5Q8uAbeCD5aqgVBnSyQme23N",
     "hotkey": "5FCjb3AhsMQm6StwCr3eNvFiPpVYfek3mDZEwpJAkwd2d6X3",
-    "snapshots": 5,
+    "snapshots": 6,
     "best_rank": 13,
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-13T06:41:15+00:00",
@@ -4581,6 +4596,21 @@
         "rank_change": "9",
         "alpha_change": "-28.618954233",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 88,
+        "coldkey": "5EkVEnuj99ieuhckR5DYssiT5Q8uAbeCD5aqgVBnSyQme23N",
+        "hotkey": "5FCjb3AhsMQm6StwCr3eNvFiPpVYfek3mDZEwpJAkwd2d6X3",
+        "alpha_stake": 0.0,
+        "tao_balance": 0.0,
+        "incentive": 0.0066071565,
+        "emission": 0.975450377,
+        "rank": 19,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -6,
+        "alpha_change": 0.0,
+        "tao_change": 0.0
       }
     ]
   },
@@ -4608,19 +4638,19 @@
         "tao_change": ""
       },
       {
-        "uid": 240,
-        "coldkey": "5EjZ7pWm1NugbQ1JjS4BPF8Th4XGosGFwuUrkAZWwbjwjzSJ",
-        "hotkey": "5DFnXJ1uHR8UNMzPc8htpbJcqtR7z9SLikP8aHHuhLauwmuA",
-        "alpha_stake": 0.736576755,
-        "tao_balance": 0.0,
-        "incentive": 0.0038605325,
-        "emission": 0.57102042,
-        "rank": 28,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -8,
-        "alpha_change": -0.3261339489999999,
-        "tao_change": 0.0
+        "rank": "28",
+        "uid": "240",
+        "coldkey": "5EjZ7pWm1NugbQ1JjS4BPF8Th4XGosGFwuUrkAZWwbjwjzSJ",
+        "hotkey": "5DFnXJ1uHR8UNMzPc8htpbJcqtR7z9SLikP8aHHuhLauwmuA",
+        "alpha_stake": "0.736576755",
+        "tao_balance": "0.0",
+        "incentive": "0.0038605325",
+        "emission": "0.57102042",
+        "rank_change": "-8",
+        "alpha_change": "-0.3261339489999999",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -5038,19 +5068,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 68,
-        "coldkey": "5HKbLidVsYRENa9EkvAg46CUAScsacokbToDWrRRe9gsToFk",
-        "hotkey": "5GEpubJpphB2Yi6bs8nDBchVfUC3fL2ThXwxmTwzSn5Au87c",
-        "alpha_stake": 16.164809197,
-        "tao_balance": 0.0,
-        "incentive": 0.0106813153,
-        "emission": 1.577506862,
-        "rank": 18,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -2,
-        "alpha_change": 14.787038003000001,
-        "tao_change": 0.0
+        "rank": "18",
+        "uid": "68",
+        "coldkey": "5HKbLidVsYRENa9EkvAg46CUAScsacokbToDWrRRe9gsToFk",
+        "hotkey": "5GEpubJpphB2Yi6bs8nDBchVfUC3fL2ThXwxmTwzSn5Au87c",
+        "alpha_stake": "16.164809197",
+        "tao_balance": "0.0",
+        "incentive": "0.0106813153",
+        "emission": "1.577506862",
+        "rank_change": "-2",
+        "alpha_change": "14.787038003000001",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -5058,9 +5088,9 @@
     "uid": 138,
     "coldkey": "5GJqZYDskw7DGFxNmwfVNq3j27H5WJZbwwJJo4F4VcBXfGtF",
     "hotkey": "5CfaJ817vpL7PzBwijLJd2PLe86a2synojuP1z81CJA52TXj",
-    "snapshots": 24,
+    "snapshots": 25,
     "best_rank": 1,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-14T06:16:58+00:00",
@@ -5408,18 +5438,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "2",
+        "uid": "138",
+        "coldkey": "5GJqZYDskw7DGFxNmwfVNq3j27H5WJZbwwJJo4F4VcBXfGtF",
+        "hotkey": "5CfaJ817vpL7PzBwijLJd2PLe86a2synojuP1z81CJA52TXj",
+        "alpha_stake": "21993.587911591",
+        "tao_balance": "0.0",
+        "incentive": "0.151903563",
+        "emission": "22.422338315",
+        "rank_change": "1",
+        "alpha_change": "-6951.724267779002",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 138,
         "coldkey": "5GJqZYDskw7DGFxNmwfVNq3j27H5WJZbwwJJo4F4VcBXfGtF",
         "hotkey": "5CfaJ817vpL7PzBwijLJd2PLe86a2synojuP1z81CJA52TXj",
-        "alpha_stake": 21993.587911591,
+        "alpha_stake": 22555.816597529,
         "tao_balance": 0.0,
-        "incentive": 0.151903563,
-        "emission": 22.422338315,
-        "rank": 2,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
+        "incentive": 0.4734416724,
+        "emission": 69.881395962,
+        "rank": 1,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
         "rank_change": 1,
-        "alpha_change": -6951.724267779002,
+        "alpha_change": 562.2286859380001,
         "tao_change": 0.0
       }
     ]
@@ -5513,9 +5558,9 @@
     "uid": 159,
     "coldkey": "5EPNf61NXRF7TTqCCL5MHM46wQD8YmwUPfnGKhRQLMogWnTo",
     "hotkey": "5E7G6zxsUzuynUKeNuMZ6DUNNRFKAHdGMVh2dkgthwNf2d5L",
-    "snapshots": 26,
+    "snapshots": 27,
     "best_rank": 5,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-14T06:16:58+00:00",
@@ -5893,18 +5938,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "5",
+        "uid": "159",
+        "coldkey": "5EPNf61NXRF7TTqCCL5MHM46wQD8YmwUPfnGKhRQLMogWnTo",
+        "hotkey": "5E7G6zxsUzuynUKeNuMZ6DUNNRFKAHdGMVh2dkgthwNf2d5L",
+        "alpha_stake": "1738.182237189",
+        "tao_balance": "0.0",
+        "incentive": "0.0680094606",
+        "emission": "10.03846433",
+        "rank_change": "17",
+        "alpha_change": "64.28453280899998",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 159,
         "coldkey": "5EPNf61NXRF7TTqCCL5MHM46wQD8YmwUPfnGKhRQLMogWnTo",
         "hotkey": "5E7G6zxsUzuynUKeNuMZ6DUNNRFKAHdGMVh2dkgthwNf2d5L",
-        "alpha_stake": 1738.182237189,
+        "alpha_stake": 1785.645523531,
         "tao_balance": 0.0,
-        "incentive": 0.0680094606,
-        "emission": 10.03846433,
-        "rank": 5,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": 17,
-        "alpha_change": 64.28453280899998,
+        "incentive": 0.0075989929,
+        "emission": 1.123078306,
+        "rank": 14,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -9,
+        "alpha_change": 47.46328634199995,
         "tao_change": 0.0
       }
     ]
@@ -6453,19 +6513,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 87,
-        "coldkey": "5F6eBJCf1BvSMjd3UzsYXV6u1aznHE4vBM6grzwK76DnB6ts",
-        "hotkey": "5ERC36TJpfwswUWrDHHCA9UQbJFcTrUQtTGWmKxp7RLaZgCf",
-        "alpha_stake": 0.0,
-        "tao_balance": 0.0,
-        "incentive": 0.1132524605,
-        "emission": 16.717286467,
-        "rank": 3,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": 22,
-        "alpha_change": 0.0,
-        "tao_change": 0.0
+        "rank": "3",
+        "uid": "87",
+        "coldkey": "5F6eBJCf1BvSMjd3UzsYXV6u1aznHE4vBM6grzwK76DnB6ts",
+        "hotkey": "5ERC36TJpfwswUWrDHHCA9UQbJFcTrUQtTGWmKxp7RLaZgCf",
+        "alpha_stake": "0.0",
+        "tao_balance": "0.0",
+        "incentive": "0.1132524605",
+        "emission": "16.717286467",
+        "rank_change": "22",
+        "alpha_change": "0.0",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -6753,9 +6813,9 @@
     "uid": 160,
     "coldkey": "5DxtJXcF4wAx7o8arUcPAW5kSUDH7WZEciCwpSrTa1cNwJ5Z",
     "hotkey": "5HYajiCqdLSsNX9Nco3Ws74RPj44kfwrWreVLCHNG1LuBFPJ",
-    "snapshots": 6,
+    "snapshots": 7,
     "best_rank": 11,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-15T06:24:36+00:00",
@@ -6846,6 +6906,21 @@
         "rank_change": "-13",
         "alpha_change": "0.7415412309999994",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 160,
+        "coldkey": "5DxtJXcF4wAx7o8arUcPAW5kSUDH7WZEciCwpSrTa1cNwJ5Z",
+        "hotkey": "5HYajiCqdLSsNX9Nco3Ws74RPj44kfwrWreVLCHNG1LuBFPJ",
+        "alpha_stake": 179.993417414,
+        "tao_balance": 0.0,
+        "incentive": 0.0053253986,
+        "emission": 0.786369842,
+        "rank": 22,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 5,
+        "alpha_change": 161.994039679,
+        "tao_change": 0.0
       }
     ]
   },
@@ -7658,9 +7733,9 @@
     "uid": 140,
     "coldkey": "5D4umxP1NKbWGBcF3XEmKqweTM8CNFY4guEJeoPXKfdf2hEY",
     "hotkey": "5Gsb5whmT9ETfceFiRwSPCkdCBFzV7gSUwxbcHL9EXWviHUZ",
-    "snapshots": 15,
+    "snapshots": 16,
     "best_rank": 2,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-16T06:23:55+00:00",
@@ -7873,18 +7948,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "13",
+        "uid": "140",
+        "coldkey": "5D4umxP1NKbWGBcF3XEmKqweTM8CNFY4guEJeoPXKfdf2hEY",
+        "hotkey": "5Gsb5whmT9ETfceFiRwSPCkdCBFzV7gSUwxbcHL9EXWviHUZ",
+        "alpha_stake": "5.217283991",
+        "tao_balance": "0.0",
+        "incentive": "0.0189211872",
+        "emission": "2.792871333",
+        "rank_change": "3",
+        "alpha_change": "-10.709121613999999",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 140,
         "coldkey": "5D4umxP1NKbWGBcF3XEmKqweTM8CNFY4guEJeoPXKfdf2hEY",
         "hotkey": "5Gsb5whmT9ETfceFiRwSPCkdCBFzV7gSUwxbcHL9EXWviHUZ",
-        "alpha_stake": 5.217283991,
+        "alpha_stake": 47.007944144,
         "tao_balance": 0.0,
-        "incentive": 0.0189211872,
-        "emission": 2.792871333,
-        "rank": 13,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": 3,
-        "alpha_change": -10.709121613999999,
+        "incentive": 0.009750515,
+        "emission": 1.439347457,
+        "rank": 12,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 1,
+        "alpha_change": 41.790660153,
         "tao_change": 0.0
       }
     ]
@@ -7958,9 +8048,9 @@
     "uid": 227,
     "coldkey": "5HnKuKyFfjPgbRyo37KywMZrUP8uMESHmHsoeH7sZqoLF7GB",
     "hotkey": "5CoV8RJ5pc4TxFgsp8pPwKs6ZZ5Ku4tE1maY3GYhSwtjcJWy",
-    "snapshots": 2,
-    "best_rank": 26,
-    "last_seen": "2026-12-01",
+    "snapshots": 3,
+    "best_rank": 24,
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-16T06:23:55+00:00",
@@ -7991,6 +8081,21 @@
         "rank_change": "3",
         "alpha_change": "11.622512351",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 227,
+        "coldkey": "5HnKuKyFfjPgbRyo37KywMZrUP8uMESHmHsoeH7sZqoLF7GB",
+        "hotkey": "5CoV8RJ5pc4TxFgsp8pPwKs6ZZ5Ku4tE1maY3GYhSwtjcJWy",
+        "alpha_stake": 12.85848001,
+        "tao_balance": 0.0,
+        "incentive": 0.0050812543,
+        "emission": 0.751946044,
+        "rank": 24,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 2,
+        "alpha_change": -1.1107805200000005,
+        "tao_change": 0.0
       }
     ]
   },
@@ -8468,19 +8573,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 174,
-        "coldkey": "5EcMskMQ1W3aEFx8M6mduaQWtKLLr14dfCUzmKDWPhuUEbHG",
-        "hotkey": "5CtNogMCiwirDTopMZRqmecoFetoU6QXumfCBRv64F7yL47K",
-        "alpha_stake": 125.500140816,
-        "tao_balance": 0.0,
-        "incentive": 0.0046692607,
-        "emission": 0.69056432,
-        "rank": 25,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": 1,
-        "alpha_change": 42.441477029,
-        "tao_change": 0.0
+        "rank": "25",
+        "uid": "174",
+        "coldkey": "5EcMskMQ1W3aEFx8M6mduaQWtKLLr14dfCUzmKDWPhuUEbHG",
+        "hotkey": "5CtNogMCiwirDTopMZRqmecoFetoU6QXumfCBRv64F7yL47K",
+        "alpha_stake": "125.500140816",
+        "tao_balance": "0.0",
+        "incentive": "0.0046692607",
+        "emission": "0.69056432",
+        "rank_change": "1",
+        "alpha_change": "42.441477029",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -8718,19 +8823,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 145,
-        "coldkey": "5C83e2YPZfaDv1AVcMWZXhHAjmYxB79kQkgNS6hwHmoAcS9T",
-        "hotkey": "5CJE226QWrgbHVhzMdxnMJ6K8YwZ7GdkjZVMNqaCVDdX5sSh",
-        "alpha_stake": 6.371219334,
-        "tao_balance": 0.0,
-        "incentive": 0.0042877852,
-        "emission": 0.634419769,
-        "rank": 27,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -13,
-        "alpha_change": -2.6121605170000004,
-        "tao_change": 0.0
+        "rank": "27",
+        "uid": "145",
+        "coldkey": "5C83e2YPZfaDv1AVcMWZXhHAjmYxB79kQkgNS6hwHmoAcS9T",
+        "hotkey": "5CJE226QWrgbHVhzMdxnMJ6K8YwZ7GdkjZVMNqaCVDdX5sSh",
+        "alpha_stake": "6.371219334",
+        "tao_balance": "0.0",
+        "incentive": "0.0042877852",
+        "emission": "0.634419769",
+        "rank_change": "-13",
+        "alpha_change": "-2.6121605170000004",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -9183,9 +9288,9 @@
     "uid": 238,
     "coldkey": "5D5guu4uwkAk1LKQkcX6odrd36DjeKw3aLuPM488ztpFuuUo",
     "hotkey": "5ER75HnrFfKxoYn9FyC4f9aZZfy1WVrAfpc4W4aDDYrmbWnZ",
-    "snapshots": 20,
+    "snapshots": 21,
     "best_rank": 1,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-18T07:23:47+00:00",
@@ -9473,18 +9578,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "14",
+        "uid": "238",
+        "coldkey": "5D5guu4uwkAk1LKQkcX6odrd36DjeKw3aLuPM488ztpFuuUo",
+        "hotkey": "5ER75HnrFfKxoYn9FyC4f9aZZfy1WVrAfpc4W4aDDYrmbWnZ",
+        "alpha_stake": "264.164158454",
+        "tao_balance": "0.0",
+        "incentive": "0.0180819409",
+        "emission": "2.669997918",
+        "rank_change": "-12",
+        "alpha_change": "85.01666351000003",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 238,
         "coldkey": "5D5guu4uwkAk1LKQkcX6odrd36DjeKw3aLuPM488ztpFuuUo",
         "hotkey": "5ER75HnrFfKxoYn9FyC4f9aZZfy1WVrAfpc4W4aDDYrmbWnZ",
-        "alpha_stake": 264.164158454,
+        "alpha_stake": 136.157466024,
         "tao_balance": 0.0,
-        "incentive": 0.0180819409,
-        "emission": 2.669997918,
-        "rank": 14,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": -12,
-        "alpha_change": 85.01666351000003,
+        "incentive": 0.0136110475,
+        "emission": 2.010568508,
+        "rank": 8,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 6,
+        "alpha_change": -128.00669243000002,
         "tao_change": 0.0
       }
     ]
@@ -9668,19 +9788,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 57,
-        "coldkey": "5F6eBJCf1BvSMjd3UzsYXV6u1aznHE4vBM6grzwK76DnB6ts",
-        "hotkey": "5Dc29jW2PemmjzC4s5b6suKxghtkckB5XgzimGSCUGsmzevt",
-        "alpha_stake": 0.0,
-        "tao_balance": 0.0,
-        "incentive": 0.022278172,
-        "emission": 3.28903162,
-        "rank": 10,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": 8,
-        "alpha_change": 0.0,
-        "tao_change": 0.0
+        "rank": "10",
+        "uid": "57",
+        "coldkey": "5F6eBJCf1BvSMjd3UzsYXV6u1aznHE4vBM6grzwK76DnB6ts",
+        "hotkey": "5Dc29jW2PemmjzC4s5b6suKxghtkckB5XgzimGSCUGsmzevt",
+        "alpha_stake": "0.0",
+        "tao_balance": "0.0",
+        "incentive": "0.022278172",
+        "emission": "3.28903162",
+        "rank_change": "8",
+        "alpha_change": "0.0",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -9768,19 +9888,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 36,
-        "coldkey": "5FWmDgyXSMWsfZ1CwyJCKjBhAvLdtGA8ur6LUZnXF1kqUEbR",
-        "hotkey": "5D2CWYNnsFpeetuEXUrVJayHsZXJRziCtS3qjhNmXHpEVzEU",
-        "alpha_stake": 1.13235116,
-        "tao_balance": 0.0,
-        "incentive": 0.0044556344,
-        "emission": 0.659758298,
-        "rank": 26,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -1,
-        "alpha_change": -0.44560358499999997,
-        "tao_change": 0.0
+        "rank": "26",
+        "uid": "36",
+        "coldkey": "5FWmDgyXSMWsfZ1CwyJCKjBhAvLdtGA8ur6LUZnXF1kqUEbR",
+        "hotkey": "5D2CWYNnsFpeetuEXUrVJayHsZXJRziCtS3qjhNmXHpEVzEU",
+        "alpha_stake": "1.13235116",
+        "tao_balance": "0.0",
+        "incentive": "0.0044556344",
+        "emission": "0.659758298",
+        "rank_change": "-1",
+        "alpha_change": "-0.44560358499999997",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -9888,9 +10008,9 @@
     "uid": 84,
     "coldkey": "5CcbwD9dh2LERrhwHYxvLoaAMwBCw1jdX6sCsMfNLpEt5c6d",
     "hotkey": "5GLLMrG3qK5YSwFskQ8DZTx8mr8HrCJ9VLx95rm5d1HV6KrC",
-    "snapshots": 6,
+    "snapshots": 7,
     "best_rank": 13,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-19T07:21:15+00:00",
@@ -9968,18 +10088,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "20",
+        "uid": "84",
+        "coldkey": "5CcbwD9dh2LERrhwHYxvLoaAMwBCw1jdX6sCsMfNLpEt5c6d",
+        "hotkey": "5GLLMrG3qK5YSwFskQ8DZTx8mr8HrCJ9VLx95rm5d1HV6KrC",
+        "alpha_stake": "21.889903924",
+        "tao_balance": "0.0",
+        "incentive": "0.0068665599",
+        "emission": "1.015191211",
+        "rank_change": "9",
+        "alpha_change": "10.176847077999998",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 84,
         "coldkey": "5CcbwD9dh2LERrhwHYxvLoaAMwBCw1jdX6sCsMfNLpEt5c6d",
         "hotkey": "5GLLMrG3qK5YSwFskQ8DZTx8mr8HrCJ9VLx95rm5d1HV6KrC",
-        "alpha_stake": 21.889903924,
+        "alpha_stake": 0.626083761,
         "tao_balance": 0.0,
-        "incentive": 0.0068665599,
-        "emission": 1.015191211,
-        "rank": 20,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": 9,
-        "alpha_change": 10.176847077999998,
+        "incentive": 0.0042267491,
+        "emission": 0.626083749,
+        "rank": 30,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -10,
+        "alpha_change": -21.263820163,
         "tao_change": 0.0
       }
     ]
@@ -10128,9 +10263,9 @@
     "uid": 182,
     "coldkey": "5Eno7zFA4Do7ZtJkYPm1reqN2JV4EGaT5V7fJZFK6nx3sHvQ",
     "hotkey": "5EqAaw5G3VJqrxdSkrmxHmgTjrThRL8k3ne6camuCYKv2gU3",
-    "snapshots": 5,
+    "snapshots": 6,
     "best_rank": 9,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-20T07:10:47+00:00",
@@ -10206,6 +10341,21 @@
         "rank_change": "3",
         "alpha_change": "-7.468911666999997",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 182,
+        "coldkey": "5Eno7zFA4Do7ZtJkYPm1reqN2JV4EGaT5V7fJZFK6nx3sHvQ",
+        "hotkey": "5EqAaw5G3VJqrxdSkrmxHmgTjrThRL8k3ne6camuCYKv2gU3",
+        "alpha_stake": 2.772463248,
+        "tao_balance": 0.0,
+        "incentive": 0.0051270314,
+        "emission": 0.758400459,
+        "rank": 23,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -13,
+        "alpha_change": -28.615266261,
+        "tao_change": 0.0
       }
     ]
   },
@@ -10213,9 +10363,9 @@
     "uid": 189,
     "coldkey": "5C8YhWDZfkxNCHKhjTTo8fmfcjAhbQTGP8VtEv5fBKLt9cVo",
     "hotkey": "5G9C15F6xcVbNfG6fpAaK6JkUzPXKZswaeCMLpeyBk9tuCMU",
-    "snapshots": 9,
+    "snapshots": 10,
     "best_rank": 4,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-20T07:10:47+00:00",
@@ -10351,6 +10501,21 @@
         "rank_change": "-7",
         "alpha_change": "-36.734385981",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 189,
+        "coldkey": "5C8YhWDZfkxNCHKhjTTo8fmfcjAhbQTGP8VtEv5fBKLt9cVo",
+        "hotkey": "5G9C15F6xcVbNfG6fpAaK6JkUzPXKZswaeCMLpeyBk9tuCMU",
+        "alpha_stake": 2.251651294,
+        "tao_balance": 0.0,
+        "incentive": 0.0073395895,
+        "emission": 1.084351404,
+        "rank": 16,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 12,
+        "alpha_change": -50.664872567,
+        "tao_change": 0.0
       }
     ]
   },
@@ -10358,9 +10523,9 @@
     "uid": 188,
     "coldkey": "5EcdMpEAjig1f1Jpe9zRRjfE6JYonfTmeut5DjrDmErC3kLg",
     "hotkey": "5CLTEgQ5sgGTqTVAENqxFXL3Mkgap6TvBh6xQmv9NiiQq7qs",
-    "snapshots": 7,
+    "snapshots": 8,
     "best_rank": 7,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-20T07:10:47+00:00",
@@ -10466,6 +10631,21 @@
         "rank_change": "0",
         "alpha_change": "14.334985401000004",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 188,
+        "coldkey": "5EcdMpEAjig1f1Jpe9zRRjfE6JYonfTmeut5DjrDmErC3kLg",
+        "hotkey": "5CLTEgQ5sgGTqTVAENqxFXL3Mkgap6TvBh6xQmv9NiiQq7qs",
+        "alpha_stake": 5.945916629,
+        "tao_balance": 0.0,
+        "incentive": 0.0138704509,
+        "emission": 2.049295341,
+        "rank": 7,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 14,
+        "alpha_change": -52.86289557,
+        "tao_change": 0.0
       }
     ]
   },
@@ -10473,9 +10653,9 @@
     "uid": 75,
     "coldkey": "5Fvci7wQKqS6c11QVvpmeJ8xPtpQaHNfq62jCw9mN4HN2M5T",
     "hotkey": "5F1Uc4BimzdAyxd96K5GkXcERhZRBwWTSdvbgUjwwG6yWhe3",
-    "snapshots": 6,
+    "snapshots": 7,
     "best_rank": 10,
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-20T07:10:47+00:00",
@@ -10566,6 +10746,21 @@
         "rank_change": "-16",
         "alpha_change": "-9.856203440000002",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 75,
+        "coldkey": "5Fvci7wQKqS6c11QVvpmeJ8xPtpQaHNfq62jCw9mN4HN2M5T",
+        "hotkey": "5F1Uc4BimzdAyxd96K5GkXcERhZRBwWTSdvbgUjwwG6yWhe3",
+        "alpha_stake": 41.067532321,
+        "tao_balance": 0.0,
+        "incentive": 0.0065613794,
+        "emission": 0.969246628,
+        "rank": 20,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 6,
+        "alpha_change": 19.256711075000002,
+        "tao_change": 0.0
       }
     ]
   },
@@ -10738,9 +10933,9 @@
     "uid": 162,
     "coldkey": "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
     "hotkey": "5GjJKu7TCsNqevYSg996Unsk45ePqVHfKwy9o1uzRo5Y4Yzw",
-    "snapshots": 21,
+    "snapshots": 22,
     "best_rank": 1,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-20T07:10:47+00:00",
@@ -11043,18 +11238,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "1",
+        "uid": "162",
+        "coldkey": "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
+        "hotkey": "5GjJKu7TCsNqevYSg996Unsk45ePqVHfKwy9o1uzRo5Y4Yzw",
+        "alpha_stake": "703.332118558",
+        "tao_balance": "0.0",
+        "incentive": "0.1528343633",
+        "emission": "22.560382323",
+        "rank_change": "0",
+        "alpha_change": "452.26203470300004",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 162,
         "coldkey": "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
         "hotkey": "5GjJKu7TCsNqevYSg996Unsk45ePqVHfKwy9o1uzRo5Y4Yzw",
-        "alpha_stake": 703.332118558,
+        "alpha_stake": 257.510504882,
         "tao_balance": 0.0,
-        "incentive": 0.1528343633,
-        "emission": 22.560382323,
-        "rank": 1,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": 0,
-        "alpha_change": 452.26203470300004,
+        "incentive": 0.0140230411,
+        "emission": 2.071885965,
+        "rank": 6,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -5,
+        "alpha_change": -445.821613676,
         "tao_change": 0.0
       }
     ]
@@ -11063,9 +11273,9 @@
     "uid": 73,
     "coldkey": "5D5WSR4hzFdj3kc3sS326yiutwfbsKpkgZpWFPG33ikKZQmQ",
     "hotkey": "5F1u3ELZwSfMFUxtoVWJhuHmkMzhBsrQsMirjRdP9E9vE8dK",
-    "snapshots": 5,
-    "best_rank": 11,
-    "last_seen": "2026-12-11",
+    "snapshots": 6,
+    "best_rank": 2,
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-20T07:10:47+00:00",
@@ -11141,6 +11351,21 @@
         "rank_change": "-5",
         "alpha_change": "-2.2414550559999995",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 73,
+        "coldkey": "5D5WSR4hzFdj3kc3sS326yiutwfbsKpkgZpWFPG33ikKZQmQ",
+        "hotkey": "5F1u3ELZwSfMFUxtoVWJhuHmkMzhBsrQsMirjRdP9E9vE8dK",
+        "alpha_stake": 28.231486299,
+        "tao_balance": 0.0,
+        "incentive": 0.0957198444,
+        "emission": 14.128532,
+        "rank": 2,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 14,
+        "alpha_change": 17.771504149000002,
+        "tao_change": 0.0
       }
     ]
   },
@@ -11713,9 +11938,9 @@
     "uid": 181,
     "coldkey": "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
     "hotkey": "5EUTdFoXK3umomhHEsmYrHg4NTr9umS8zzkVSugoN7rZmDmZ",
-    "snapshots": 8,
+    "snapshots": 9,
     "best_rank": 4,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-21T07:02:09+00:00",
@@ -11823,18 +12048,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "4",
+        "uid": "181",
+        "coldkey": "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
+        "hotkey": "5EUTdFoXK3umomhHEsmYrHg4NTr9umS8zzkVSugoN7rZmDmZ",
+        "alpha_stake": "34.172556118",
+        "tao_balance": "0.0",
+        "incentive": "0.0957656214",
+        "emission": "14.135373404",
+        "rank_change": "8",
+        "alpha_change": "-58.776846319",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 181,
         "coldkey": "5HBXSHKZvj6MLFF98bw4y7AN3eCXCrU447XYpRNKimpArGJK",
         "hotkey": "5EUTdFoXK3umomhHEsmYrHg4NTr9umS8zzkVSugoN7rZmDmZ",
-        "alpha_stake": 34.172556118,
+        "alpha_stake": 64.536131697,
         "tao_balance": 0.0,
-        "incentive": 0.0957656214,
-        "emission": 14.135373404,
-        "rank": 4,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": 8,
-        "alpha_change": -58.776846319,
+        "incentive": 0.0102540627,
+        "emission": 1.5157254,
+        "rank": 11,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -7,
+        "alpha_change": 30.363575579,
         "tao_change": 0.0
       }
     ]
@@ -12328,19 +12568,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 178,
-        "coldkey": "5ELgHZkYnVNtwVFvz3bqH6PCYN7XStbo1WoQve58F6Vn79c4",
-        "hotkey": "5HTXLZzzSVzuhm5FShKt5X8XZhPJQsRvEgCnwxBAhMmQJrLs",
-        "alpha_stake": 30.878456581,
-        "tao_balance": 0.0,
-        "incentive": 0.0205539025,
-        "emission": 3.03386947,
-        "rank": 11,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": 15,
-        "alpha_change": 18.543170159,
-        "tao_change": 0.0
+        "rank": "11",
+        "uid": "178",
+        "coldkey": "5ELgHZkYnVNtwVFvz3bqH6PCYN7XStbo1WoQve58F6Vn79c4",
+        "hotkey": "5HTXLZzzSVzuhm5FShKt5X8XZhPJQsRvEgCnwxBAhMmQJrLs",
+        "alpha_stake": "30.878456581",
+        "tao_balance": "0.0",
+        "incentive": "0.0205539025",
+        "emission": "3.03386947",
+        "rank_change": "15",
+        "alpha_change": "18.543170159",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -13433,9 +13673,9 @@
     "uid": 204,
     "coldkey": "5Fha4pxKmpP55oM8ar3p8eZgiJJQREcxyF4CDB2QeqxKba3M",
     "hotkey": "5DLDytHwrsPdu6NNJMNNGvMTue6Qhntq8QLwLWK5nydQhb79",
-    "snapshots": 19,
+    "snapshots": 20,
     "best_rank": 2,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-26T08:12:39+00:00",
@@ -13708,18 +13948,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "19",
+        "uid": "204",
+        "coldkey": "5Fha4pxKmpP55oM8ar3p8eZgiJJQREcxyF4CDB2QeqxKba3M",
+        "hotkey": "5DLDytHwrsPdu6NNJMNNGvMTue6Qhntq8QLwLWK5nydQhb79",
+        "alpha_stake": "3.649097847",
+        "tao_balance": "0.0",
+        "incentive": "0.0100251774",
+        "emission": "1.481560442",
+        "rank_change": "-14",
+        "alpha_change": "-6.036522625",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 204,
         "coldkey": "5Fha4pxKmpP55oM8ar3p8eZgiJJQREcxyF4CDB2QeqxKba3M",
         "hotkey": "5DLDytHwrsPdu6NNJMNNGvMTue6Qhntq8QLwLWK5nydQhb79",
-        "alpha_stake": 3.649097847,
+        "alpha_stake": 65.392572067,
         "tao_balance": 0.0,
-        "incentive": 0.0100251774,
-        "emission": 1.481560442,
-        "rank": 19,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": -14,
-        "alpha_change": -6.036522625,
+        "incentive": 0.008377203,
+        "emission": 1.238183151,
+        "rank": 13,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 6,
+        "alpha_change": 61.74347422,
         "tao_change": 0.0
       }
     ]
@@ -13988,9 +14243,9 @@
     "uid": 250,
     "coldkey": "5FL5rSZoieUvaRkpC8ZXea8WEJGYzVKdgMuKh8z1rJXufuoi",
     "hotkey": "5D2WZw2HJTvBT7mbHHVHJiyTw57otQTG1dvSUXJz919SQ13a",
-    "snapshots": 7,
+    "snapshots": 8,
     "best_rank": 7,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-27T08:24:20+00:00",
@@ -14083,18 +14338,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "7",
+        "uid": "250",
+        "coldkey": "5FL5rSZoieUvaRkpC8ZXea8WEJGYzVKdgMuKh8z1rJXufuoi",
+        "hotkey": "5D2WZw2HJTvBT7mbHHVHJiyTw57otQTG1dvSUXJz919SQ13a",
+        "alpha_stake": "4.614067335",
+        "tao_balance": "0.0",
+        "incentive": "0.0303044175",
+        "emission": "4.47493969",
+        "rank_change": "13",
+        "alpha_change": "1.6799379709999998",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 250,
         "coldkey": "5FL5rSZoieUvaRkpC8ZXea8WEJGYzVKdgMuKh8z1rJXufuoi",
         "hotkey": "5D2WZw2HJTvBT7mbHHVHJiyTw57otQTG1dvSUXJz919SQ13a",
-        "alpha_stake": 4.614067335,
+        "alpha_stake": 27.137045663,
         "tao_balance": 0.0,
-        "incentive": 0.0303044175,
-        "emission": 4.47493969,
-        "rank": 7,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": 13,
-        "alpha_change": 1.6799379709999998,
+        "incentive": 0.0058136873,
+        "emission": 0.859520611,
+        "rank": 21,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -14,
+        "alpha_change": 22.522978328,
         "tao_change": 0.0
       }
     ]
@@ -14603,9 +14873,9 @@
     "uid": 13,
     "coldkey": "5DhJFPQAtnSYPjjmGBBVLszmgytmoMp54BRaYELkqmfwhzdT",
     "hotkey": "5FWmkRYMb2x8QdUkbuyNxVPob866DZfMwRLNkCRuP3LpBKjw",
-    "snapshots": 8,
+    "snapshots": 9,
     "best_rank": 5,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-30T08:13:27+00:00",
@@ -14726,6 +14996,21 @@
         "rank_change": "-18",
         "alpha_change": "-2.901755191",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 13,
+        "coldkey": "5DhJFPQAtnSYPjjmGBBVLszmgytmoMp54BRaYELkqmfwhzdT",
+        "hotkey": "5FWmkRYMb2x8QdUkbuyNxVPob866DZfMwRLNkCRuP3LpBKjw",
+        "alpha_stake": 7.587078648,
+        "tao_balance": 0.0,
+        "incentive": 0.0049286641,
+        "emission": 0.727586327,
+        "rank": 26,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 4,
+        "alpha_change": 4.843572684,
+        "tao_change": 0.0
       }
     ]
   },
@@ -14813,9 +15098,9 @@
     "uid": 53,
     "coldkey": "5EPQPv28a2GLEdHqvBYx3mXHMBm2ZXJjkWBqmiBRo4FhMF1S",
     "hotkey": "5GBZwzJmmtQZv31pyuzmaK3FeveH4d69n6ocrANH27BAt9Ak",
-    "snapshots": 2,
-    "best_rank": 19,
-    "last_seen": "2026-12-10",
+    "snapshots": 3,
+    "best_rank": 4,
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-11-30T08:13:27+00:00",
@@ -14846,6 +15131,21 @@
         "rank_change": "4",
         "alpha_change": "87.652714727",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 53,
+        "coldkey": "5EPQPv28a2GLEdHqvBYx3mXHMBm2ZXJjkWBqmiBRo4FhMF1S",
+        "hotkey": "5GBZwzJmmtQZv31pyuzmaK3FeveH4d69n6ocrANH27BAt9Ak",
+        "alpha_stake": 216.255412702,
+        "tao_balance": 0.0,
+        "incentive": 0.0351567864,
+        "emission": 5.189451625,
+        "rank": 4,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 15,
+        "alpha_change": 41.602677344,
+        "tao_change": 0.0
       }
     ]
   },
@@ -14993,9 +15293,9 @@
     "uid": 229,
     "coldkey": "5ECjQZDYSSHoSxCeTnqNEimLtoKcChpZ1Kbi95teSpjv7pig",
     "hotkey": "5D343VqMxFiiydYgk15kzgh9jkSKqm7QB5j2ji5oLVNQPyeo",
-    "snapshots": 2,
+    "snapshots": 3,
     "best_rank": 14,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-12-01T16:00:17+00:00",
@@ -15026,6 +15326,21 @@
         "rank_change": "2",
         "alpha_change": "0.8797467470000004",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 229,
+        "coldkey": "5ECjQZDYSSHoSxCeTnqNEimLtoKcChpZ1Kbi95teSpjv7pig",
+        "hotkey": "5D343VqMxFiiydYgk15kzgh9jkSKqm7QB5j2ji5oLVNQPyeo",
+        "alpha_stake": 3.141332427,
+        "tao_balance": 0.0,
+        "incentive": 0.0043793393,
+        "emission": 0.648260538,
+        "rank": 29,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -15,
+        "alpha_change": -2.6381249660000003,
+        "tao_change": 0.0
       }
     ]
   },
@@ -15223,19 +15538,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 32,
-        "coldkey": "5DFRyVcGgbMouYNznc4hdUjXs6j7gufa7YG78LHNpbdRibu3",
-        "hotkey": "5CvrUgTRuXQYEfbBNZ6vE5ABR8bQJJ1XHU52cmCifAwtmQK9",
-        "alpha_stake": 125.300853811,
-        "tao_balance": 0.0,
-        "incentive": 0.0066681926,
-        "emission": 0.986059845,
-        "rank": 21,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -9,
-        "alpha_change": 2.468381531999995,
-        "tao_change": 0.0
+        "rank": "21",
+        "uid": "32",
+        "coldkey": "5DFRyVcGgbMouYNznc4hdUjXs6j7gufa7YG78LHNpbdRibu3",
+        "hotkey": "5CvrUgTRuXQYEfbBNZ6vE5ABR8bQJJ1XHU52cmCifAwtmQK9",
+        "alpha_stake": "125.300853811",
+        "tao_balance": "0.0",
+        "incentive": "0.0066681926",
+        "emission": "0.986059845",
+        "rank_change": "-9",
+        "alpha_change": "2.468381531999995",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -15643,9 +15958,9 @@
     "uid": 252,
     "coldkey": "5HKbLidVsYRENa9EkvAg46CUAScsacokbToDWrRRe9gsToFk",
     "hotkey": "5Dw9AM2zeLX2XzZNse5TFtRRK9KvydVPF3VRYn8dy13AYwuV",
-    "snapshots": 3,
+    "snapshots": 4,
     "best_rank": 14,
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-12-05T07:40:11+00:00",
@@ -15691,6 +16006,21 @@
         "rank_change": "-3",
         "alpha_change": "0.8247820279999999",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 252,
+        "coldkey": "5HKbLidVsYRENa9EkvAg46CUAScsacokbToDWrRRe9gsToFk",
+        "hotkey": "5Dw9AM2zeLX2XzZNse5TFtRRK9KvydVPF3VRYn8dy13AYwuV",
+        "alpha_stake": 28.264589953,
+        "tao_balance": 0.0,
+        "incentive": 0.0068818189,
+        "emission": 1.017655187,
+        "rank": 18,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 9,
+        "alpha_change": 26.802801998000003,
+        "tao_change": 0.0
       }
     ]
   },
@@ -15813,19 +16143,19 @@
         "tao_change": ""
       },
       {
-        "uid": 42,
-        "coldkey": "5HBmLcrSUBfyUwCmnhrYMxcHDu1m1afPRPSz5pKZxMTAKqWi",
-        "hotkey": "5DULXs7P4R5xjc913Ryr6hudZg9f7hutkAtftbcDvii2BuC9",
-        "alpha_stake": 2.724064025,
-        "tao_balance": 0.0,
-        "incentive": 0.0036163882,
-        "emission": 0.533930576,
-        "rank": 29,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -16,
-        "alpha_change": -176.048595594,
-        "tao_change": 0.0
+        "rank": "29",
+        "uid": "42",
+        "coldkey": "5HBmLcrSUBfyUwCmnhrYMxcHDu1m1afPRPSz5pKZxMTAKqWi",
+        "hotkey": "5DULXs7P4R5xjc913Ryr6hudZg9f7hutkAtftbcDvii2BuC9",
+        "alpha_stake": "2.724064025",
+        "tao_balance": "0.0",
+        "incentive": "0.0036163882",
+        "emission": "0.533930576",
+        "rank_change": "-16",
+        "alpha_change": "-176.048595594",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -15853,19 +16183,19 @@
         "tao_change": ""
       },
       {
-        "uid": 47,
-        "coldkey": "5GiwTxh2KKfM2rBiaazhjPumGuDeysnk5KhgkVkSnc5Gv1RE",
-        "hotkey": "5FAHXTvtKtsmDBnrmN3je66roYebLwZ4rFCXxjpiZUDoUeP3",
-        "alpha_stake": 3.565390534,
-        "tao_balance": 0.0,
-        "incentive": 0.0241550317,
-        "emission": 3.56539044,
-        "rank": 8,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": 16,
-        "alpha_change": -10.890404406,
-        "tao_change": 0.0
+        "rank": "8",
+        "uid": "47",
+        "coldkey": "5GiwTxh2KKfM2rBiaazhjPumGuDeysnk5KhgkVkSnc5Gv1RE",
+        "hotkey": "5FAHXTvtKtsmDBnrmN3je66roYebLwZ4rFCXxjpiZUDoUeP3",
+        "alpha_stake": "3.565390534",
+        "tao_balance": "0.0",
+        "incentive": "0.0241550317",
+        "emission": "3.56539044",
+        "rank_change": "16",
+        "alpha_change": "-10.890404406",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -15873,9 +16203,9 @@
     "uid": 58,
     "coldkey": "5F6eBJCf1BvSMjd3UzsYXV6u1aznHE4vBM6grzwK76DnB6ts",
     "hotkey": "5FYogbh8cvq3XVEugLGs3AfWgZ44BWBxwLknDxWwjyLdMuHG",
-    "snapshots": 2,
-    "best_rank": 20,
-    "last_seen": "2026-12-10",
+    "snapshots": 3,
+    "best_rank": 5,
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-12-07T08:01:43+00:00",
@@ -15906,6 +16236,21 @@
         "rank_change": "6",
         "alpha_change": "0.0",
         "tao_change": "0.0"
+      },
+      {
+        "uid": 58,
+        "coldkey": "5F6eBJCf1BvSMjd3UzsYXV6u1aznHE4vBM6grzwK76DnB6ts",
+        "hotkey": "5FYogbh8cvq3XVEugLGs3AfWgZ44BWBxwLknDxWwjyLdMuHG",
+        "alpha_stake": 0.0,
+        "tao_balance": 0.0,
+        "incentive": 0.0249332418,
+        "emission": 3.681201516,
+        "rank": 5,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 15,
+        "alpha_change": 0.0,
+        "tao_change": 0.0
       }
     ]
   },
@@ -15913,9 +16258,9 @@
     "uid": 221,
     "coldkey": "5CSHfySNX5aasfpzivcNK6NMfYSsgvj1bQrTZ5w16P66cLbg",
     "hotkey": "5Hp5JfTbM7fv6N1WZYmECA8eDMJ6Kow4oZE4nkgXmJgcW2iK",
-    "snapshots": 8,
+    "snapshots": 9,
     "best_rank": 2,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-12-08T10:54:10+00:00",
@@ -16023,18 +16368,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "23",
+        "uid": "221",
+        "coldkey": "5CSHfySNX5aasfpzivcNK6NMfYSsgvj1bQrTZ5w16P66cLbg",
+        "hotkey": "5Hp5JfTbM7fv6N1WZYmECA8eDMJ6Kow4oZE4nkgXmJgcW2iK",
+        "alpha_stake": "718.676618483",
+        "tao_balance": "0.0",
+        "incentive": "0.0054016938",
+        "emission": "0.798658295",
+        "rank_change": "-3",
+        "alpha_change": "39.575062335999974",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 221,
         "coldkey": "5CSHfySNX5aasfpzivcNK6NMfYSsgvj1bQrTZ5w16P66cLbg",
         "hotkey": "5Hp5JfTbM7fv6N1WZYmECA8eDMJ6Kow4oZE4nkgXmJgcW2iK",
-        "alpha_stake": 718.676618483,
+        "alpha_stake": 763.657572789,
         "tao_balance": 0.0,
-        "incentive": 0.0054016938,
-        "emission": 0.798658295,
-        "rank": 23,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": -3,
-        "alpha_change": 39.575062335999974,
+        "incentive": 0.0070038911,
+        "emission": 1.035942845,
+        "rank": 17,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 6,
+        "alpha_change": 44.98095430600006,
         "tao_change": 0.0
       }
     ]
@@ -16133,19 +16493,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 79,
-        "coldkey": "5Hh7guanCH7kDVEZRTjdb2ndf78NLfkeaRCgqsmZ5Xdcp33j",
-        "hotkey": "5FupYEGPLBsWfYZTbHpzsrsH8TLxCbg39zJGbwSGy8NqdeFH",
-        "alpha_stake": 7.310452494,
-        "tao_balance": 0.0,
-        "incentive": 0.0202944991,
-        "emission": 2.997034759,
-        "rank": 12,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": 8,
-        "alpha_change": -0.8382143329999998,
-        "tao_change": 0.0
+        "rank": "12",
+        "uid": "79",
+        "coldkey": "5Hh7guanCH7kDVEZRTjdb2ndf78NLfkeaRCgqsmZ5Xdcp33j",
+        "hotkey": "5FupYEGPLBsWfYZTbHpzsrsH8TLxCbg39zJGbwSGy8NqdeFH",
+        "alpha_stake": "7.310452494",
+        "tao_balance": "0.0",
+        "incentive": "0.0202944991",
+        "emission": "2.997034759",
+        "rank_change": "8",
+        "alpha_change": "-0.8382143329999998",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -16153,9 +16513,9 @@
     "uid": 80,
     "coldkey": "5GL7S2eXZBSzPrSC3yLpMZZX6XYatr7o6TGVobwpqWgw6qcM",
     "hotkey": "5GZEyBcHtiLeX96mMmuo5vHNikP9C4EzxdUzva2ANhxoQiLU",
-    "snapshots": 4,
+    "snapshots": 5,
     "best_rank": 17,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-12-09T11:14:30+00:00",
@@ -16203,18 +16563,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "17",
+        "uid": "80",
+        "coldkey": "5GL7S2eXZBSzPrSC3yLpMZZX6XYatr7o6TGVobwpqWgw6qcM",
+        "hotkey": "5GZEyBcHtiLeX96mMmuo5vHNikP9C4EzxdUzva2ANhxoQiLU",
+        "alpha_stake": "4.812394794",
+        "tao_balance": "0.0",
+        "incentive": "0.0121156634",
+        "emission": "1.790459598",
+        "rank_change": "4",
+        "alpha_change": "-2.4261823609999995",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 80,
         "coldkey": "5GL7S2eXZBSzPrSC3yLpMZZX6XYatr7o6TGVobwpqWgw6qcM",
         "hotkey": "5GZEyBcHtiLeX96mMmuo5vHNikP9C4EzxdUzva2ANhxoQiLU",
-        "alpha_stake": 4.812394794,
+        "alpha_stake": 25.559838837,
         "tao_balance": 0.0,
-        "incentive": 0.0121156634,
-        "emission": 1.790459598,
-        "rank": 17,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": 4,
-        "alpha_change": -2.4261823609999995,
+        "incentive": 0.0049134051,
+        "emission": 0.727203902,
+        "rank": 27,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -10,
+        "alpha_change": 20.747444043,
         "tao_change": 0.0
       }
     ]
@@ -16333,9 +16708,9 @@
     "uid": 219,
     "coldkey": "5FRjpXtYZ5uxRcGcEoR6cxtxhgV9hk5mye2WsbGCAT3gEyou",
     "hotkey": "5FnH9NJ719YUmYREdAFPxjpf4DFq6RzC6REUej7Q7nPgZ8SN",
-    "snapshots": 6,
+    "snapshots": 7,
     "best_rank": 3,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-12-10T14:25:57+00:00",
@@ -16413,18 +16788,33 @@
         "tao_change": "0.0"
       },
       {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "22",
+        "uid": "219",
+        "coldkey": "5FRjpXtYZ5uxRcGcEoR6cxtxhgV9hk5mye2WsbGCAT3gEyou",
+        "hotkey": "5FnH9NJ719YUmYREdAFPxjpf4DFq6RzC6REUej7Q7nPgZ8SN",
+        "alpha_stake": "26.856561226",
+        "tao_balance": "0.0",
+        "incentive": "0.0066376745",
+        "emission": "0.980988661",
+        "rank_change": "-5",
+        "alpha_change": "12.627694984",
+        "tao_change": "0.0"
+      },
+      {
         "uid": 219,
         "coldkey": "5FRjpXtYZ5uxRcGcEoR6cxtxhgV9hk5mye2WsbGCAT3gEyou",
         "hotkey": "5FnH9NJ719YUmYREdAFPxjpf4DFq6RzC6REUej7Q7nPgZ8SN",
-        "alpha_stake": 26.856561226,
+        "alpha_stake": 29.287799626,
         "tao_balance": 0.0,
-        "incentive": 0.0066376745,
-        "emission": 0.980988661,
-        "rank": 22,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": -5,
-        "alpha_change": 12.627694984,
+        "incentive": 0.0073701076,
+        "emission": 1.08865437,
+        "rank": 15,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 7,
+        "alpha_change": 2.4312384000000016,
         "tao_change": 0.0
       }
     ]
@@ -16588,19 +16978,19 @@
         "tao_change": "0.0"
       },
       {
-        "uid": 11,
-        "coldkey": "5EkVEnuj99ieuhckR5DYssiT5Q8uAbeCD5aqgVBnSyQme23N",
-        "hotkey": "5DhUicWgfnmAWpLQRPiFKLQrnbngpnKYEL5SVSTTAvntcmsj",
-        "alpha_stake": 0.0,
-        "tao_balance": 0.0,
-        "incentive": 0.0238498512,
-        "emission": 3.521011638,
-        "rank": 9,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": 4,
-        "alpha_change": 0.0,
-        "tao_change": 0.0
+        "rank": "9",
+        "uid": "11",
+        "coldkey": "5EkVEnuj99ieuhckR5DYssiT5Q8uAbeCD5aqgVBnSyQme23N",
+        "hotkey": "5DhUicWgfnmAWpLQRPiFKLQrnbngpnKYEL5SVSTTAvntcmsj",
+        "alpha_stake": "0.0",
+        "tao_balance": "0.0",
+        "incentive": "0.0238498512",
+        "emission": "3.521011638",
+        "rank_change": "4",
+        "alpha_change": "0.0",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -16653,19 +17043,19 @@
         "tao_change": ""
       },
       {
-        "uid": 46,
-        "coldkey": "5DeezvpdcV4ZjirQtt3L4mfS984ryJejQYEfzrgEYaYU4n4x",
-        "hotkey": "5G1uaWFjNkiyHcNDb8Xmoj2hGpFpr8eX1NNuWUzmqqG9JLAt",
-        "alpha_stake": 0.0,
-        "tao_balance": 0.0,
-        "incentive": 0.0051270314,
-        "emission": 0.758575929,
-        "rank": 24,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -14,
-        "alpha_change": -12.607397507,
-        "tao_change": 0.0
+        "rank": "24",
+        "uid": "46",
+        "coldkey": "5DeezvpdcV4ZjirQtt3L4mfS984ryJejQYEfzrgEYaYU4n4x",
+        "hotkey": "5G1uaWFjNkiyHcNDb8Xmoj2hGpFpr8eX1NNuWUzmqqG9JLAt",
+        "alpha_stake": "0.0",
+        "tao_balance": "0.0",
+        "incentive": "0.0051270314",
+        "emission": "0.758575929",
+        "rank_change": "-14",
+        "alpha_change": "-12.607397507",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -16698,9 +17088,9 @@
     "uid": 21,
     "coldkey": "5GhPqsT8h4NowgZzc2j9Wyd4cMcU24gvmaJ4qGkiN6dJeagh",
     "hotkey": "5FGyYYfSManBGczcv1ULA4JZoCQkpXQErayK6YGDGtaKxb8U",
-    "snapshots": 1,
-    "best_rank": 15,
-    "last_seen": "2026-12-15",
+    "snapshots": 2,
+    "best_rank": 10,
+    "last_seen": "2026-12-17",
     "history": [
       {
         "observed_at": "2026-12-15T19:30:11+00:00",
@@ -16716,6 +17106,21 @@
         "rank_change": "",
         "alpha_change": "",
         "tao_change": ""
+      },
+      {
+        "uid": 21,
+        "coldkey": "5GhPqsT8h4NowgZzc2j9Wyd4cMcU24gvmaJ4qGkiN6dJeagh",
+        "hotkey": "5FGyYYfSManBGczcv1ULA4JZoCQkpXQErayK6YGDGtaKxb8U",
+        "alpha_stake": 82.866790029,
+        "tao_balance": 0.0,
+        "incentive": 0.0105897612,
+        "emission": 1.564498994,
+        "rank": 10,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": 5,
+        "alpha_change": 4.451892533999995,
+        "tao_change": 0.0
       }
     ]
   },
@@ -16743,19 +17148,19 @@
         "tao_change": ""
       },
       {
-        "uid": 123,
-        "coldkey": "5F7gFZFGJG3VCTSgY821PBSqqsou3rY5jxWAgDxLUkVxVAdi",
-        "hotkey": "5GQuYp8gDWuBZEBkQX2n6toxFnNQDPburCznyomjwg3HLKGx",
-        "alpha_stake": 0.935655393,
-        "tao_balance": 0.0,
-        "incentive": 0.0035553521,
-        "emission": 0.524930741,
-        "rank": 30,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
-        "rank_change": -5,
-        "alpha_change": -0.817538849,
-        "tao_change": 0.0
+        "rank": "30",
+        "uid": "123",
+        "coldkey": "5F7gFZFGJG3VCTSgY821PBSqqsou3rY5jxWAgDxLUkVxVAdi",
+        "hotkey": "5GQuYp8gDWuBZEBkQX2n6toxFnNQDPburCznyomjwg3HLKGx",
+        "alpha_stake": "0.935655393",
+        "tao_balance": "0.0",
+        "incentive": "0.0035553521",
+        "emission": "0.524930741",
+        "rank_change": "-5",
+        "alpha_change": "-0.817538849",
+        "tao_change": "0.0"
       }
     ]
   },
@@ -16788,24 +17193,39 @@
     "uid": 82,
     "coldkey": "5HBmLcrSUBfyUwCmnhrYMxcHDu1m1afPRPSz5pKZxMTAKqWi",
     "hotkey": "5GjmKCnJ4bNbq32QdP7Riqdygk7pQ9apfThKL3KcNzgDyYmp",
-    "snapshots": 1,
+    "snapshots": 2,
     "best_rank": 15,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "history": [
+      {
+        "observed_at": "2026-12-16T11:43:36+00:00",
+        "date": "2026-12-16",
+        "rank": "15",
+        "uid": "82",
+        "coldkey": "5HBmLcrSUBfyUwCmnhrYMxcHDu1m1afPRPSz5pKZxMTAKqWi",
+        "hotkey": "5GjmKCnJ4bNbq32QdP7Riqdygk7pQ9apfThKL3KcNzgDyYmp",
+        "alpha_stake": "0.0",
+        "tao_balance": "0.0",
+        "incentive": "0.0137026017",
+        "emission": "2.023203504",
+        "rank_change": "",
+        "alpha_change": "",
+        "tao_change": ""
+      },
       {
         "uid": 82,
         "coldkey": "5HBmLcrSUBfyUwCmnhrYMxcHDu1m1afPRPSz5pKZxMTAKqWi",
         "hotkey": "5GjmKCnJ4bNbq32QdP7Riqdygk7pQ9apfThKL3KcNzgDyYmp",
         "alpha_stake": 0.0,
         "tao_balance": 0.0,
-        "incentive": 0.0137026017,
-        "emission": 2.023203504,
-        "rank": 15,
-        "observed_at": "2026-12-16T11:43:36+00:00",
-        "date": "2026-12-16",
-        "rank_change": null,
-        "alpha_change": null,
-        "tao_change": null
+        "incentive": 0.0049591821,
+        "emission": 0.733987681,
+        "rank": 25,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": -10,
+        "alpha_change": 0.0,
+        "tao_change": 0.0
       }
     ]
   },
@@ -16818,16 +17238,66 @@
     "last_seen": "2026-12-16",
     "history": [
       {
-        "uid": 67,
-        "coldkey": "5EZBzWsRNTeJ12LxH7U6XusUvkAjYKaqKjsErrewqxTSMLTT",
-        "hotkey": "5HTVgg6VeCDRjvk7T8LaJGzNv1pQAKaiyXyT6JV2hmMPgMpS",
-        "alpha_stake": 54.060329189,
-        "tao_balance": 0.0,
-        "incentive": 0.0124055848,
-        "emission": 1.832439241,
-        "rank": 16,
         "observed_at": "2026-12-16T11:43:36+00:00",
         "date": "2026-12-16",
+        "rank": "16",
+        "uid": "67",
+        "coldkey": "5EZBzWsRNTeJ12LxH7U6XusUvkAjYKaqKjsErrewqxTSMLTT",
+        "hotkey": "5HTVgg6VeCDRjvk7T8LaJGzNv1pQAKaiyXyT6JV2hmMPgMpS",
+        "alpha_stake": "54.060329189",
+        "tao_balance": "0.0",
+        "incentive": "0.0124055848",
+        "emission": "1.832439241",
+        "rank_change": "",
+        "alpha_change": "",
+        "tao_change": ""
+      }
+    ]
+  },
+  "95": {
+    "uid": 95,
+    "coldkey": "5E744RYCazWaxn6Dqsh65adt5oY1UQqnzVhujr6KWWVPirHE",
+    "hotkey": "5EDF9w3hBPKbb2rDdV8h5affzQEWMyvcANyi2mFEP9jYfQJ7",
+    "snapshots": 1,
+    "best_rank": 3,
+    "last_seen": "2026-12-17",
+    "history": [
+      {
+        "uid": 95,
+        "coldkey": "5E744RYCazWaxn6Dqsh65adt5oY1UQqnzVhujr6KWWVPirHE",
+        "hotkey": "5EDF9w3hBPKbb2rDdV8h5affzQEWMyvcANyi2mFEP9jYfQJ7",
+        "alpha_stake": 22.986876632,
+        "tao_balance": 0.0,
+        "incentive": 0.0824597543,
+        "emission": 12.171464816,
+        "rank": 3,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
+        "rank_change": null,
+        "alpha_change": null,
+        "tao_change": null
+      }
+    ]
+  },
+  "41": {
+    "uid": 41,
+    "coldkey": "5HEhC8gCEVdfXMLY8M9D1QDKE1tNUFa5QdVRmcrk4TFqwrAs",
+    "hotkey": "5FRz441JfSGRr12jKU8vsQS1GStwEG1Si1CUaEVdwBu5ms2a",
+    "snapshots": 1,
+    "best_rank": 9,
+    "last_seen": "2026-12-17",
+    "history": [
+      {
+        "uid": 41,
+        "coldkey": "5HEhC8gCEVdfXMLY8M9D1QDKE1tNUFa5QdVRmcrk4TFqwrAs",
+        "hotkey": "5FRz441JfSGRr12jKU8vsQS1GStwEG1Si1CUaEVdwBu5ms2a",
+        "alpha_stake": 20.513494066,
+        "tao_balance": 0.0,
+        "incentive": 0.0123140307,
+        "emission": 1.818009996,
+        "rank": 9,
+        "observed_at": "2026-12-17T05:47:34+00:00",
+        "date": "2026-12-17",
         "rank_change": null,
         "alpha_change": null,
         "tao_change": null
